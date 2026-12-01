@@ -15,7 +15,7 @@ Both are **Browser** sources of 500 × 236 pixels at X `1160`, Y `1141` of the c
 
 ### The place
 
-Chosen by the owner on 2026-11-22 in the wireframe of [`docs/mockups/hud.html`](mockups/hud.html), over screenshots of a boss fight, the hideout, the stash with the inventory, the world map and the Atlas (served with `python3 .claude/skills/html-mockups/assets/serve.py 8790`, then http://127.0.0.1:8790/docs/mockups/hud.html, **Style**: **Wireframe**, **Game zones**: **Shown**). The HUD sits at the bottom, 24 pixels right of the webcam (its text starts at X 1172 and ends at most at X 1632), its bottom at Y 1365, above the experience bar: it covers nothing of the game's interface on these screens.
+Chosen by the owner on 2026-11-22 in the wireframe of [`docs/mockups/hud.html`](mockups/hud.html), over screenshots of a boss fight, the hideout, the stash with the inventory, the world map and the Atlas (served with `python3 docs/mockups/serve.py 8790`, then http://127.0.0.1:8790/docs/mockups/hud.html, **Style**: **Wireframe**, **Game zones**: **Shown**). The HUD sits at the bottom, 24 pixels right of the webcam (its text starts at X 1172 and ends at most at X 1632), its bottom at Y 1365, above the experience bar: it covers nothing of the game's interface on these screens.
 
 It can cover one thing: the bottom of the price window of Exile Market, for an item of the inventory. That window opens left of the inventory, 420 pixels wide, its top level with the pointer ([`specs.md` of Exile Market](https://github.com/sylent-dev/rust-exile-market/blob/main/specs.md#window-over-the-game)), and the cells of the inventory are at the bottom of the screen. The fix belongs to Exile Market, which could keep its window above the HUD ([`backlog.md`](../backlog.md)).
 

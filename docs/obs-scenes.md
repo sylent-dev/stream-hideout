@@ -75,7 +75,7 @@ A Browser source was chosen over Text sources: on Linux, the text source (**Text
 
 ### Design
 
-Chosen by the owner on 2026-11-15 in the mock-up [`docs/mockups/screens.html`](mockups/screens.html) (skill `html-mockups`, served with `python3 .claude/skills/html-mockups/assets/serve.py 8790`, then http://127.0.0.1:8790/docs/mockups/screens.html), in the art direction of [sylent.art](https://sylent.art/) and [exile-market.sylent.tools](https://exile-market.sylent.tools/):
+Chosen by the owner on 2026-11-15 in the mock-up [`docs/mockups/screens.html`](mockups/screens.html) (skill `html-mockups`, served with `python3 docs/mockups/serve.py 8790`, then http://127.0.0.1:8790/docs/mockups/screens.html), in the art direction of [sylent.art](https://sylent.art/) and [exile-market.sylent.tools](https://exile-market.sylent.tools/):
 
 - **Colors**: neutral black `#0a0a0a`, white, the weak gray `#a3a3a3` of the subtitles, the faint gray `#858585` of the disclaimer, and the red of Exile Market `#e5383b` as the only signal color, on the last word of each title and on the link.
 - **Fonts**: Manrope 800 with tight tracking (−0.045 em) for the titles; Cormorant Garamond italic 500 for the subtitles, as on exile-market.sylent.tools; Manrope for the footer.

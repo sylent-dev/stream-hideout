@@ -63,6 +63,10 @@ Two folders are the exchange area between the owner and Claude Code. They are ig
 - `outputs/`: what Claude Code produces for the owner: reports, review notes, previews to compare. Name them `<YYYY-MM-DD>-<subject>.<ext>` when they are meant to be kept for a while, and delete them once used. Claude Code's own checks (test screenshots) stay in its scratchpad, never in `outputs/`.
 - Anything meant to last goes elsewhere and is committed: documentation in `docs/`, OBS exports in `obs/`, overlays in `overlays/`, images and sounds in `assets/`.
 
+## Mock-ups
+
+- The mock-ups of the overlays and scenes (`docs/mockups/`) follow the shared skills `html-mockups`, `mockup-screenshots` and `mockup-decisions`, adapted to OBS by `docs/overlay-mockups.md` (the canvas, the viewing sizes, the screenshots of the game, the port 8790, the end in `overlays/`): read it before building or changing a mock-up; where they differ, it wins.
+
 ## Tests by hand
 
 - A check the owner runs by hand (a stream test, a scene, an overlay in OBS, an alert) gets a step-by-step guide in `docs/`, not instructions in the chat: what to start first, each test with its expected result, a blank table of results, and a free test last. The guides stay blank templates: the results come back in the conversation.
@@ -109,3 +113,4 @@ Follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.
 ## Claude Code settings
 
 - The claude.ai connectors are turned off in `.claude/settings.json` (`disableClaudeAiConnectors`), and the skills this project doesn't use are hidden from the model (`skillOverrides`), since their descriptions would be sent with every message. The owner can still run a skill with `/<name>`; remove a line when the project needs it.
+- The shared skills (`html-mockups` and the others) come from [sylent-dev/claude-skills](https://github.com/sylent-dev/claude-skills), linked into `~/.claude/skills/` on each computer (see its README): one source of truth for every project, never copied into `.claude/skills/`. A lesson that improves one of them goes back to that repository; a rule of this project only stays in this file or in `docs/`.
